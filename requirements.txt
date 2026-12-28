@@ -1,0 +1,12 @@
+torch
+torchvision
+pillow
+numpy
+tqdm
+nltk
+pycocoevalcap
+mlflow
+fastapi
+uvicorn
+python-multipart
+pytest
